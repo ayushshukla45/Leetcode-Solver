@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0844-backspace-string-compare) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/1844-replace-all-digits-with-characters) |
 ## Stack
 |  |
 | ------- |
