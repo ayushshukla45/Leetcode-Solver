@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0119-pascals-triangle-ii](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0119-pascals-triangle-ii) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -169,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0287-find-the-duplicate-number) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
