@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0567-permutation-in-string) |
 | [0844-backspace-string-compare](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0844-backspace-string-compare) |
@@ -175,4 +176,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Tree
+|  |
+| ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0297-serialize-and-deserialize-binary-tree) |
+## Depth-First Search
+|  |
+| ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0297-serialize-and-deserialize-binary-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0297-serialize-and-deserialize-binary-tree) |
+## Design
+|  |
+| ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0297-serialize-and-deserialize-binary-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/ayushshukla45/Leetcode-Solver/tree/master/0297-serialize-and-deserialize-binary-tree) |
 <!---LeetCode Topics End-->
